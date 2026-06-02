@@ -20,7 +20,7 @@ Built with a full LLMOps stack: hybrid retrieval, reranking, real-time monitorin
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/shivaniharane/research-assistant.git
+git clone https://github.com/ishaharne03/research-assistant.git
 cd research-assistant
 
 # 2. Add your Cohere API key
@@ -241,6 +241,6 @@ RAG keeps the LLM general-purpose and retrieves context at query time. Fine-tuni
 
 ## 👩‍💻 Author
 
-Built by **Shivani Harane** as part of a research assistantship in the MS Computer Science program.
+Built by **Isha Harne** as part of a research assistantship in the MS Computer Science program.
 
-**Get in touch:** [LinkedIn](https://linkedin.com/in/shivaniharane) · [GitHub](https://github.com/shivaniharane)
+
